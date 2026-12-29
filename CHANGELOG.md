@@ -1,3 +1,9 @@
+## [0.3.6](https://github.com/theQRL/js-qrl-cryptography/compare/v0.3.5...v0.3.6) (2026-12-29)
+
+### Bug Fixes
+
+* update @theqrl/mldsa87 from 2.2.0 to 2.2.1 ([eefa0cb](https://github.com/theQRL/js-qrl-cryptography/commit/eefa0cb5dbcdaf61d68f97660211b88eca61d006))
+
 ## [0.3.5](https://github.com/theQRL/js-qrl-cryptography/compare/v0.3.4...v0.3.5) (2026-12-19)
 
 ### Bug Fixes
